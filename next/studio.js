@@ -120,7 +120,7 @@ function landing(){
   ["medicator","🖼️","مدیکاتور","تصویر مدیریتی، تحلیل و تصمیم","medicator/"+role,true],
   ["behavior","🎭","هنر رفتار با افراد دشوار","موقعیت دشوار، گفت‌وگو و Role Play","behavior/"+role,true]
  ];
- return '<section class="landing-head"><div class="copper-line"></div><div class="hero-stickers" aria-label="مفاهیم یادگیری"><span>⚙️ محیط صنعتی</span><span>🤝 همکاری</span><span>🎯 اقدام</span></div><span class="kicker">NAAVSANAT · CONTEXTUAL LEARNING</span><h1>رفتار سازمانی را<br><em>در موقعیت واقعی تمرین کنیم.</em></h1><p>تجربه واقعیِ کار، نقطه شروع یادگیری است؛ با انتخاب، تحلیل و گفت‌وگو به یک رفتار حرفه‌ای‌تر می‌رسیم.</p></section>'+
+ return '<section class="landing-head"><div class="copper-line"></div><div class="hero-stickers" aria-label="مفاهیم یادگیری"><span>⚙️ محیط صنعتی</span><span>🤝 همکاری</span><span>🎯 اقدام</span></div><span class="kicker hb-client-wordmark">آزمایشگاه فرهنگ ناوصنعت</span><h1>رفتار سازمانی را<br><em>در موقعیت واقعی تمرین کنیم.</em></h1><p>تجربه واقعیِ کار، نقطه شروع یادگیری است؛ با انتخاب، تحلیل و گفت‌وگو به یک رفتار حرفه‌ای‌تر می‌رسیم.</p></section>'+
  '<section class="home-roles" aria-label="انتخاب مسیر"><h2>مسیر یادگیری را انتخاب کنید</h2><div class="role-grid">'+items.map(function(x){
  return '<a class="role-tile'+(x[5]?" module-tile":"")+'" href="#/'+x[4]+'"><span class="role-icon" aria-hidden="true">'+x[1]+'</span><strong>'+x[2]+'</strong><span class="role-desc">'+x[3]+'</span>'+(x[5]?'<span class="module-tag">ماژول مستقل</span>':'')+'<span class="role-enter">ورود <span aria-hidden="true">←</span></span></a>';
  }).join("")+'</div></section>';
